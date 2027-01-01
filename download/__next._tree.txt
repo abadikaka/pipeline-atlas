@@ -1,2 +1,3 @@
-:HL["/pipeline-atlas/_next/static/css/530116fa6bbaf9c6.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"download","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"Q0C9kyZ-xbgoTUBrWIJfV"}
+:HL["/pipeline-atlas/_next/static/css/115b4b18f25285bc.css","style"]
+:HL["/pipeline-atlas/atlas-icon.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"download","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"AFja8CfZYutdfDxS3ERn5"}
